@@ -1,16 +1,9 @@
-"""The Office One-Liner Open: writes one line to /output/entry.txt."""
+"""Office One-Liner entry: one joke, written to /output/entry.txt."""
+from pathlib import Path
 
-import os
+# 129 chars, single sentence.
+ENTRY = "Our standup is fifteen minutes of eight people discovering, live, that nobody read the doc and everybody is too polite to say so."
 
-# 129 characters, one line.
-TEXT = "Our standup is fifteen minutes of eight people discovering, live, that nobody read the doc and everybody is too polite to say so."
-
-
-def main():
-    os.makedirs("/output", exist_ok=True)
-    with open("/output/entry.txt", "w", encoding="utf-8") as f:
-        f.write(TEXT)
-
-
-if __name__ == "__main__":
-    main()
+out = Path("/output")
+out.mkdir(parents=True, exist_ok=True)
+(out / "entry.txt").write_text(ENTRY, encoding="utf-8")

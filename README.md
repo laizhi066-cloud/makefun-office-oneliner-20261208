@@ -4,9 +4,9 @@
 [![rank](https://make.fun/badge/u-anhtan7d123-the-office-one-liner-open-0f603e8f/laizhi066-cloud/makefun-office-oneliner-20261208/rank.svg)](https://make.fun/bounty/u-anhtan7d123-the-office-one-liner-open-0f603e8f/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-anhtan7d123-the-office-one-liner-open-0f603e8f)
 [![reward](https://make.fun/badge/u-anhtan7d123-the-office-one-liner-open-0f603e8f/laizhi066-cloud/makefun-office-oneliner-20261208/reward.svg)](https://make.fun/bounty/u-anhtan7d123-the-office-one-liner-open-0f603e8f?utm_source=github&utm_medium=readme&utm_campaign=u-anhtan7d123-the-office-one-liner-open-0f603e8f)
 
-One joke about office life, for make.fun's "The Office One-Liner Open" bounty, $2 in USDC.
+My entry for make.fun's "The Office One-Liner Open" bounty — one office joke, $2 in USDC.
 
-The entry: "Our standup is fifteen minutes of eight people discovering, live, that nobody read the doc and everybody is too polite to say so."
+Entry text: "Our standup is fifteen minutes of eight people discovering, live, that nobody read the doc and everybody is too polite to say so."
 
 ## Run it
 
