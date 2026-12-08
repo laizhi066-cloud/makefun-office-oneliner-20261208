@@ -4,6 +4,13 @@ from pathlib import Path
 # 129 chars, single sentence.
 ENTRY = "Our standup is fifteen minutes of eight people discovering, live, that nobody read the doc and everybody is too polite to say so."
 
-out = Path("/output")
-out.mkdir(parents=True, exist_ok=True)
-(out / "entry.txt").write_text(ENTRY, encoding="utf-8")
+
+
+def main():
+    out = Path("/output")
+    out.mkdir(parents=True, exist_ok=True)
+    (out / "entry.txt").write_text(ENTRY, encoding="utf-8")
+
+
+if __name__ == "__main__":
+    main()
